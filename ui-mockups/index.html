@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Trackplan Control UI — mockups</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/mock.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><i></i> Trackplan</div>
+  <nav class="nav" id="nav" aria-label="Sections"></nav>
+  <span class="grow"></span>
+  <div class="row" id="tools" style="gap:14px"></div>
+</header>
+<main>
+  <section class="screen" id="screen-topology"></section>
+  <section class="screen" id="screen-assets"></section>
+  <section class="screen" id="screen-dataflows"></section>
+  <section class="screen" id="screen-strategies"></section>
+  <section class="screen" id="screen-events"></section>
+  <section class="screen" id="screen-types"></section>
+</main>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script>window.APP = { views: {} };</script>
+<script src="js/model.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/graphcanvas.js"></script>
+<script src="js/view-topology.js"></script>
+<script src="js/view-assets.js"></script>
+<script src="js/view-strategies.js"></script>
+<script src="js/view-misc.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
